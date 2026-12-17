@@ -1,23 +1,30 @@
 # AI Film Studio
 
+> **Current recommended version / 当前推荐下载版本：AI-Film-Studio-V0.8-Full**
+>
+> **New users should download the complete standalone package directly: `AI-Film-Studio-V0.8-Full-Complete.zip`.** It is the consolidated full package. You do not need to install v0.2, v0.3, v0.4, v0.5, v0.55, v0.6 or v0.65 first, and you do not need any incremental update package.
+>
+> Download the full ZIP, extract it, and install the complete `AI-Film-Studio-V0.8-Full` folder. Do not install individual subfolders.
+
 A modular film-production skill framework for AI agents and local language models.
 
 面向小说、剧本和虚拟电影制作的专业 Skill 体系。支持导演、编剧、美术、表演与动作、摄影、剪辑、声音及审片的分工协作。
 
-> **Release status / 发布状态:** This repository is being initialized. Historical source archives are not yet uploaded. The instructions below describe the original packages, not a currently installable checkout.
+> **Release status / 发布状态:** V0.8 Full is the current recommended consolidated package. Older v0.2–v0.6 packages are historical versions; v0.5/v0.55/v0.6 were incremental in their original release sequence and are not prerequisites for V0.8 Full. The complete V0.8 archive is named `AI-Film-Studio-V0.8-Full-Complete.zip`.
 
 ## Which version should I use? / 版本选择
 
 | Version | Purpose | Dependency |
 | --- | --- | --- |
-| v0.2 | Text-based directing, storyboard and editing workflow | Standalone skill |
-| v0.3 | Storyboard, spatial continuity and optional Blender previs | Standalone skill |
-| v0.4 | Eight professional roles, shared contracts and offline validation | Base package, includes legacy v0.3 |
-| v0.5 | Creative rules, physical feedback, continuity and camera design | v0.4 base |
-| v0.55 | Reference-image planning and validation extension | Compatible host integration required |
-| v0.6 | Cinematic choreography and cumulative creative rules | v0.4 base, integration instructions |
+| **V0.8 Full** | **Current recommended complete standalone package; consolidated install, no historical upgrade chain** | **Standalone full package** |
+| v0.2 | Text-based directing, storyboard and editing workflow | Historical standalone skill |
+| v0.3 | Storyboard, spatial continuity and optional Blender previs | Historical standalone skill |
+| v0.4 | Eight professional roles, shared contracts and offline validation | Historical base package |
+| v0.5 | Creative rules, physical feedback, continuity and camera design | Historical incremental package |
+| v0.55 | Reference-image planning and validation extension | Historical extension |
+| v0.6 | Cinematic choreography and cumulative creative rules | Historical incremental package |
 
-v0.5 and v0.6 are incremental packages, not standalone installations. Do not blindly concatenate or overwrite versions.
+**For new installations, use V0.8 Full only.** Do not install older packages first or combine historical packages manually.
 
 ## Quick start / 快速开始
 
@@ -61,4 +68,4 @@ Keep planning, actual tool execution, rendered evidence and approved final outpu
 
 ## License and status
 
-Historical packages are research/prototype snapshots. Public visibility alone is not an open-source license. Check the applicable license and third-party rights before redistribution or reuse; no additional license grant is implied by this README. Release archives and their verified checksums will be listed when actually uploaded.
+Historical packages are research/prototype snapshots. Public visibility alone is not an open-source license. Check the applicable license and third-party rights before redistribution or reuse; no additional license grant is implied by this README. The V0.8 Full package is the recommended consolidated distribution. Its archive should be distributed as the complete ZIP named above.
